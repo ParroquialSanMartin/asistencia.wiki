@@ -18,3 +18,4 @@ PERSONAL ADMINISTRATIVO
 ![WhatsApp Image 2024-10-11 at 3 47 41 PM (3)](https://github.com/user-attachments/assets/b7ac55a2-8930-4982-b633-79fccaca406a)
 ![WhatsApp Image 2024-10-11 at 3 47 41 PM (4)](https://github.com/user-attachments/assets/6c21ab5a-3028-4a92-b13a-554d19c1e791)
 ![WhatsApp Image 2024-10-11 at 3 47 41 PM](https://github.com/user-attachments/assets/2a3a6c37-8cd3-4102-bed3-cea1ec4e366a)
+https://github.com/user-attachments/assets/9bd14fa3-0382-474b-a2cd-f01dfa87f4ea
